@@ -7,6 +7,8 @@ Fait de la place sur les disques d'un PC Windows. L'appli ne se connecte jamais 
 - **Gros fichiers** : tout ce qui dépasse 50 Mo, avec un conseil. Ce qu'on coche part à la corbeille.
 - **Carte du disque** : chaque dossier est un bloc, sa surface est son poids.
 
+![L'écran Nettoyage de Balai](images/nettoyage.png)
+
 ## Installer
 
 Télécharger `BalaiSetup.exe` depuis la [dernière version](https://github.com/zlatan53/balai-releases/releases/latest), puis le lancer.
